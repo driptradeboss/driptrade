@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Driptrade – Plateforme d'offres</title>
+  <style>
+    :root { --primary:#ff4f8b;--secondary:#ff8c42;--bg:#0f0f14;--card:#1a1a24;--text:#fff;--muted:#b5b5c5; }
+    * { box-sizing:border-box;font-family:Arial,sans-serif; }
+    body{margin:0;background:linear-gradient(135deg,var(--bg),#141421);color:var(--text);}
+    header{padding:1.5rem;display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,0.4);position:sticky;top:0;}
+    header h1{margin:0;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    nav a{margin-left:1rem;color:var(--text);text-decoration:none;font-weight:bold;}
+    .hero{padding:4rem 1.5rem;text-align:center;}
+    .hero h2{font-size:2.2rem;margin-bottom:1rem;}
+    .hero p{color:var(--muted);max-width:600px;margin:auto;}
+    .coins{margin-top:2rem;font-size:1.2rem;background:var(--card);display:inline-block;padding:1rem 1.5rem;border-radius:12px;border:1px solid #2a2a3a;}
+    .section{padding:3rem 1.5rem;max-width:1100px;margin:auto;}
+    .section h3{margin-bottom:1.5rem;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;}
+    .card{background:var(--card);padding:1.5rem;border-radius:16px;border:1px solid #2a2a3a;}
+    .card span{font-size:0.9rem;color:var(--muted);}
+    .badge{display:inline-block;margin-top:0.5rem;padding:0.3rem 0.6rem;border-radius:8px;font-size:0.8rem;background:linear-gradient(90deg,var(--primary),var(--secondary));}
+    footer{padding:2rem;text-align:center;color:var(--muted);font-size:0.9rem;}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Driptrade</h1>
+  <nav><a href="#offres">Offres</a><a href="#missions">Missions</a><a href="#coins">DripCoins</a></nav>
+</header>
+<section class="hero">
+  <h2>La plateforme sociale d'offres boostées</h2>
+  <p>Publie des offres, gagne des DripCoins, booste ta visibilité et échange vocalement dans un environnement respectueux assisté par IA.</p>
+  <div class="coins">💰 Solde : <strong>1 000 DripCoins</strong></div>
+</section>
+<section id="offres" class="section">
+  <h3>📢 Offres</h3>
+  <div class="grid">
+    <div class="card"><h4>Offre gratuite</h4><span>Visibilité standard</span><div class="badge">Gratuit</div></div>
+    <div class="card"><h4>Offre mise en avant</h4><span>Plus de visibilité</span><div class="badge">-200 DripCoins</div></div>
+    <div class="card"><h4>Offre recommandée ⭐⭐⭐⭐⭐</h4><span>Boost maximal + recommandations</span><div class="badge">-500 DripCoins</div></div>
+  </div>
+</section>
+<section id="missions" class="section">
+  <h3>🎯 Missions quotidiennes</h3>
+  <div class="grid">
+    <div class="card">Recommander une offre <div class="badge">+50 DripCoins</div></div>
+    <div class="card">Publier une offre <div class="badge">+100 DripCoins</div></div>
+    <div class="card">Échange vocal respectueux <div class="badge">+80 DripCoins</div></div>
+  </div>
+</section>
+<section id="coins" class="section">
+  <h3>🪙 DripCoins</h3>
+  <p class="card">Achète ou gagne des DripCoins pour booster tes offres. L'économie est régulée par l'offre et la demande et le comportement des utilisateurs.</p>
+</section>
+<footer>© 2025 Driptrade — Réseau social d'offres nouvelle génération</footer>
+</body>
+</html>
